@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Unmesh Bhangale</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Internal CSS -->
+    <style>
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        h2 {
+            color: #4a4a4a;
+            font-family: 'Montserrat', sans-serif;
+            border-bottom: 2px solid #dcdcdc;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Unmesh</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#hobbies" class="nav-link">Hobbies</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#passion" class="nav-link">Passion</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#work" class="nav-link">Work</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#social" class="nav-link">Social</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="header" id="home">
+        <div class="header-content animate-fadeInDown">
+            <h1 style="color:#2c2c2c; font-family: 'Montserrat', sans-serif;">Unmesh Niranjan Bhangale</h1> <!-- Inline CSS -->
+            <p class="designation">2nd Year INFT Student</p>
+        </div>
+    </header>
+
+    <!-- Profile Section -->
+    <section class="profile-section" id="about">
+        <div class="profile-img animate-fadeInUp">
+            <img src="pic copy.png" alt="Profile Photo" class="profile-pic">
+        </div>
+        <div class="profile-desc animate-fadeInUp">
+            <h2>About Me</h2>
+            <p>
+                I aspire to build strong technical skills in programming and software development.
+                I want to gain practical knowledge through projects and internships.
+                My major goal is to secure a job as a <b>Software Developer</b> in a reputed MNC.
+                I focus on improving my problem-solving and coding abilities while also developing
+                good communication and teamwork skills.
+            </p>
+            <div class="goals">
+                <h3>🎯 My Goals</h3>
+                <ul>
+                    <li>Build strong technical skills in programming</li>
+                    <li>Gain practical knowledge through projects and internships</li>
+                    <li>Secure a Software Developer position in a reputed MNC</li>
+                    <li>Improve problem-solving and coding abilities</li>
+                    <li>Develop communication and teamwork skills</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Sections -->
+    <section class="content">
+        <div class="section-title">
+            <h2>My Journey</h2>
+            <p>Discover more about my interests and experiences</p>
+        </div>
+
+        <div class="cards-container">
+            <div class="card animate-fadeInUp" id="hobbies">
+                <div class="card-icon">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <h2>Hobbies</h2>
+                <p>
+                    My hobbies include learning new programming concepts, listening to music,
+                    and playing outdoor games like cricket. These activities help me relax
+                    and stay focused on my studies.
+                </p>
+                <div class="hobby-tags">
+                    <span class="tag">💻 Coding</span>
+                    <span class="tag">🎵 Music</span>
+                    <span class="tag">🏏 Cricket</span>
+                </div>
+            </div>
+
+            <div class="card animate-fadeInUp" id="passion">
+                <div class="card-icon">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <h2>Passion</h2>
+                <p>
+                    I am passionate about software development and new technologies.
+                    I enjoy solving problems using code and continuously improving my technical skills.
+                </p>
+                <div class="tech-stack">
+                    <span class="tech">HTML/CSS</span>
+                    <span class="tech">JavaScript</span>
+                    <span class="tech">Python</span>
+                </div>
+            </div>
+
+            <div class="card animate-fadeInUp" id="work">
+                <div class="card-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h2>Past Work</h2>
+                <p>
+                    I have completed basic academic projects related to web development and programming.
+                    I regularly practice coding problems to enhance my logical thinking.
+                </p>
+                <div class="projects">
+                    <div class="project-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Web Development Projects</span>
+                    </div>
+                    <div class="project-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Programming Assignments</span>
+                    </div>
+                    <div class="project-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Coding Practice</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card animate-fadeInUp" id="social">
+                <div class="card-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h2>Social Life</h2>
+                <p>
+                    I maintain a healthy social life by interacting with friends and participating
+                    in college activities. Team projects have helped me improve communication
+                    and teamwork skills.
+                </p>
+                <div class="social-activities">
+                    <div class="activity">
+                        <i class="fas fa-user-friends"></i>
+                        <span>Team Collaboration</span>
+                    </div>
+                    <div class="activity">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <span>College Events</span>
+                    </div>
+                    <div class="activity">
+                        <i class="fas fa-comments"></i>
+                        <span>Peer Learning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <h3>Let's Connect</h3>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/unmesh-bhangale-992995343/" target="_blank" class="social-icon linkedin">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/imunmesh" target="_blank" class="social-icon github">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.instagram.com/im_unmesh.16/" target="_blank" class="social-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="mailto:unmeshbhangale661@email.com" class="social-icon email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra, India</p>
+                <p><i class="fas fa-envelope"></i> unmeshbhangale661@email.com</p>
+                <p><i class="fas fa-phone"></i> +91 9324978190</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">
+                © 2026 Unmesh Bhangale. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript for Animations -->
+    <script>
+        // Animation on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.animate-fadeInUp');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animation = 'fadeInUp 0.8s ease-out forwards';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            cards.forEach(card => {
+                observer.observe(card);
+            });
+            
+            // Back to top button
+            const backToTopButton = document.getElementById('backToTop');
+            
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.add('show');
+                } else {
+                    backToTopButton.classList.remove('show');
+                }
+            });
+            
+            backToTopButton.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
